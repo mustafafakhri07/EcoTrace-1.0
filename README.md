@@ -1,173 +1,222 @@
-🌱 EcoTrace
+🌱 EcoTrace — Smart Waste Management & Digital Traceability
 
-Smart Waste Management & Digital Waste Traceability Platform
+Making waste management smarter, more transparent, and sustainable.
 
-Track: Sustainability | Smart Cities | Environmental Impact
+EcoTrace is an AI-assisted waste management platform designed to improve waste tracking, collection transparency, and recycling awareness. It aims to connect waste generators, collection systems, and recycling stakeholders through digital traceability and intelligent insights.
 
-EcoTrace is a technology-driven waste management platform designed to make waste collection, segregation, and tracking more transparent, efficient, and accountable.
+Developed by Team Unpaid Interns for WIE Hack Earth 2.0.
 
-The platform aims to connect citizens, waste collectors, and waste management authorities through a unified digital ecosystem, encouraging responsible waste disposal and promoting sustainable communities.
+---
 
-🌍 The Problem
+🚀 Key Features
 
-Waste management remains a major challenge in many communities.
+- Smart Dashboard: View waste management information and collection insights.
+- AI Assistance: Gemini-powered assistance for waste-related queries, where configured.
+- Digital Traceability: QR-based identification and tracking concept for waste records.
+- Waste Monitoring: Track collection information and waste-related data.
+- Audit Logs: Improve transparency through recorded activities.
+- Sustainability Focus: Encourage responsible waste segregation and recycling.
 
-Some common problems include:
+«Project status: EcoTrace is a hackathon prototype. Feature availability and integrations may depend on the current implementation and configuration.»
 
-- Improper waste segregation at the source.
-- Limited transparency in waste collection processes.
-- Difficulty tracking waste from collection to processing.
-- Lack of awareness and participation in responsible waste disposal.
-- Limited access to organized waste management information.
-
-Traditional waste management systems often lack the digital infrastructure needed for transparent tracking and accountability.
-
-💡 Our Solution
-
-EcoTrace aims to create a smarter waste management ecosystem through digital tracking, AI-assisted interaction, and centralized waste management information.
-
-By combining a modern web interface, database management, and AI capabilities, EcoTrace explores how technology can improve waste management practices.
-
-✨ Key Features
-
-1. Smart Waste Management Dashboard
-
-- Centralized waste management interface.
-- Waste collection and activity overview.
-- Visual representation of waste-related information.
-
-2. QR-Based Waste Traceability
-
-- Concept for assigning QR-based identities to waste records.
-- Designed to support tracking across waste management stages.
-- Helps establish a more transparent waste journey.
-
-3. AI-Powered Waste Assistant
-
-- Gemini-powered AI assistant integration.
-- Designed to help users understand waste management practices.
-- Provides assistance related to waste segregation and responsible disposal.
-
-4. Waste Scanning Concept
-
-- Scanning-oriented interface for waste identification workflows.
-- Designed to support smarter waste classification and tracking.
-
-5. Collection Tracking
-
-- Waste collection information and activity records.
-- Dashboard-oriented monitoring of collection data.
-
-6. Digital Audit Logs
-
-- Concept for maintaining waste activity records.
-- Supports transparency and traceability in waste management workflows.
-
-Note: Some features represent prototype concepts and planned workflows rather than fully operational real-world integrations.
+---
 
 🛠️ Technology Stack
 
-Technology| Purpose
-React| Frontend development
-Vite| Development and build tooling
-TypeScript| Type-safe application development
-Express.js| Backend API
-SQLite| Database management
-Google Gemini API| AI assistant integration
+Component| Technology
+Frontend| React, TypeScript
+Build Tool| Vite
+Backend| Node.js, Express
+Database| SQLite
+AI Model| Google Gemini
+Version Control| Git & GitHub
 
-🏗️ Architecture
+---
 
-EcoTrace follows a full-stack web application architecture.
+📦 Download & Extract the Project
 
-- Frontend: React, Vite, and TypeScript provide the interactive user interface.
-- Backend: Express.js handles server-side functionality and API requests.
-- Database: SQLite provides structured data storage.
-- AI Layer: Google Gemini API supports AI-assisted functionality.
+The project may be provided as a ZIP archive.
 
-🚀 Getting Started
+Windows
+
+1. Download the EcoTrace ZIP file.
+2. Open your Downloads folder.
+3. Right-click the ZIP file.
+4. Select Extract All.
+5. Choose a destination folder.
+6. Click Extract.
+7. Open the extracted project folder in VS Code.
+
+Alternatively, use PowerShell:
+
+Expand-Archive -LiteralPath ".\EcoTrace.zip" -DestinationPath ".\EcoTrace"
+
+Replace the ZIP path if your file is stored elsewhere.
+
+macOS / Linux
+
+Extract the archive using your file manager, or run:
+
+unzip EcoTrace.zip -d EcoTrace
+
+Important: Check the Folder Structure
+
+After extraction, make sure you open the actual project root, not an unnecessary outer folder.
+
+The correct folder should contain files such as:
+
+EcoTrace/
+├── package.json
+├── README.md
+├── src/
+├── public/
+├── server/
+└── ...
+
+The exact structure may differ depending on the supplied project version. Look for the main "package.json" and project configuration files.
+
+If extraction creates something like:
+
+EcoTrace/
+└── EcoTrace-main/
+    ├── package.json
+    ├── src/
+    └── ...
+
+Open "EcoTrace-main" as the project root in VS Code.
+
+Do not delete the original ZIP until you have confirmed that extraction is complete and the project runs successfully.
+
+---
+
+⚙️ Installation & Setup
 
 Prerequisites
 
-- Node.js 20 or later
-- npm
-- Google Gemini API key (for AI functionality)
+Install the following:
 
-Installation
+- "Node.js" (https://nodejs.org/) — preferably Node.js 20 or the version required by the project.
+- "Visual Studio Code" (https://code.visualstudio.com/)
+- npm (included with Node.js)
 
-Clone the repository:
+Check your installation:
 
-git clone YOUR_REPOSITORY_URL
+node -v
+npm -v
 
-Navigate into the project directory:
+1. Open the Project
 
-cd EcoTrace
+Open the extracted project folder in VS Code.
 
-Install dependencies:
+Open the integrated terminal:
+
+Terminal → New Terminal
+
+2. Install Dependencies
+
+If the root folder contains "package.json", run:
 
 npm install
 
-Environment Configuration
+If the frontend and backend have separate "package.json" files, install dependencies in each relevant directory.
 
-Create a ".env" file in the appropriate project directory and configure:
+3. Configure Environment Variables
+
+If the project uses Google Gemini, create or configure the environment file expected by the backend.
+
+Example:
 
 GEMINI_API_KEY=your_gemini_api_key
 
-Keep your API key private. Never commit your ".env" file to GitHub.
+Get an API key from:
 
-Run the Application
+"Google AI Studio" (https://aistudio.google.com/)
 
-Use the project's configured development scripts:
+Use the exact environment variable name expected by the source code. Keep API keys private.
+
+Never upload your real ".env" file or API keys to GitHub.
+
+4. Run the Application
+
+Check the "scripts" section of "package.json" to identify the available commands.
+
+For a typical Vite frontend:
 
 npm run dev
 
-If the frontend and backend use separate package configurations, follow the respective startup scripts in their directories.
+For an Express backend, use the backend's documented start or development script.
 
-🧪 Testing
+If frontend and backend are separate, run them in separate terminals.
 
-The project previously passed a set of 9 development tests.
+Vite commonly displays a local address such as:
 
-Testing was focused on validating core application functionality during prototype development.
+http://localhost:5173
 
-🌿 Our Vision
+Open the address shown in your terminal.
 
-We envision EcoTrace as a step toward a more transparent and technology-enabled waste management ecosystem.
+---
 
-By combining digital traceability, AI-assisted information, and accessible interfaces, we aim to encourage responsible waste disposal and support more sustainable communities.
+🧪 Testing & Verification
+
+Before considering the project ready:
+
+- Confirm dependencies install successfully.
+- Start the frontend and backend.
+- Check that the dashboard loads.
+- Test the available waste tracking and QR-related workflows.
+- Verify Gemini functionality if the API key is configured.
+- Check database connectivity and data persistence.
+- Run the test command if one is defined in "package.json".
+
+npm test
+
+The command may vary depending on the project configuration.
+
+---
+
+🔐 Security Notes
+
+- Never commit API keys, passwords, or private environment files.
+- Keep ".env" in ".gitignore".
+- Do not expose backend API credentials in frontend code.
+- Validate user inputs and backend requests.
+- Use environment variables for sensitive configuration.
+
+---
 
 🔮 Future Scope
 
-- Real-time waste collection tracking.
-- Advanced AI-based waste classification.
-- Fully functional QR-based waste tracking.
-- Integration with municipal waste management systems.
-- Dedicated citizen and collector applications.
-- Geographical waste collection analytics.
-- Automated reporting and sustainability insights.
+- Real-time waste collection monitoring.
+- Improved AI-based waste classification.
+- Expanded QR-based tracking.
+- Analytics and sustainability reports.
+- Integration with recycling centres and municipal systems.
+- Mobile application support.
+
+---
 
 👥 Team Unpaid Interns
 
-Built with collaboration and innovation.
-
-Team Member| Role
+Member| Role
 Mustafa Abdabhaiwala| Team Leader
 Mohit Singh Jadon| Team Member
 Kashish Pathak| Team Member
 Mradul Sharma| Team Member
 
+---
+
 🏆 Hackathon
 
 WIE Hack Earth 2.0 — Galgotias University
 
-EcoTrace was developed as a prototype-stage sustainability solution for the hackathon.
-
-📌 Project Status
-
-Prototype / Development Stage
-
-EcoTrace demonstrates the proposed digital waste management experience and its core technical direction. Further development is required for complete real-world deployment and integrations.
+EcoTrace was developed as a sustainability-focused hackathon prototype.
 
 ---
 
-🌎 EcoTrace
+📄 License
 
-Track Waste. Build Trust. Create a Greener Future. 🌱
+A license has not yet been specified. Please contact the project contributors before reusing or redistributing the project.
+
+---
+
+EcoTrace — Track Waste. Build Transparency. Create a Greener Future. 🌍
